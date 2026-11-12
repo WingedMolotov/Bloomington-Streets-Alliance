@@ -204,7 +204,7 @@ a {
         align-items: center;
     }
 
-    #joincta {
+    .cta {
         float: center;
     }
 
@@ -338,8 +338,7 @@ button {
     transform: scale(1.2);
 }
 
-#joincta {
-    background-color: #f8c423;
+.cta {
     border-radius: 10px;
     padding: .5vh .75vw;
     transition-property: background-color, font-weight;
@@ -349,10 +348,28 @@ button {
     font-size: calc(0.2vw + 17.5px);
 }
 
-#joincta:hover {
-    background-color: #ffbf00;
+.cta:hover {
     font-weight: bold;
 }
+
+#joincta {
+    background-color: #f8c423;
+    margin-right: min(1vw, 10px);
+    margin-bottom: min(1vw, 10px);
+}
+
+#joincta:hover {
+    background-color: #ffbf00;
+}
+
+#newslettercta {
+    background-color: #effff0;
+}
+
+#newslettercta:hover {
+    background-color: #e9ffea;
+}
+
 
 @media only screen and (min-width: 760px) {
     #below {
