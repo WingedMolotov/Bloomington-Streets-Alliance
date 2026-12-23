@@ -223,7 +223,8 @@ a:has(.card) {
     #cardholder > div {
         display: flex;
         flex-direction: row;
-        gap: 4vw;
+        flex-wrap: wrap;
+        gap: 2.75vw;
     }
 
     .card {
