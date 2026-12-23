@@ -221,9 +221,9 @@ a:has(.card) {
 
 @media only screen and (min-width: 760px) {
     #cardholder > div {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
+        display: grid;  
+        grid-template-columns: repeat(auto-fill, calc(67vw/3 + 4px));
+        grid-auto-rows: 1fr;
         gap: 2.75vw;
     }
 
@@ -255,6 +255,16 @@ a:has(.card) {
 
     #cardholder > div {
         position: relative;
+        display: grid;
+    }
+
+    #cardholder > div > a {
+        grid-area: 1 / 1;
+        visibility: hidden;
+    }
+
+    #cardholder > div > a.active {
+        visibility: visible;
     }
 
     .card {

@@ -9,37 +9,24 @@ const prevButton = document.getElementById('prevCard');
 const nextButton = document.getElementById('nextCard');
 
 function updateCardDisplay() {
-    cards[oldCard].classList.remove('slideOut');
-    void cards[oldCard];
-    cards[oldCard].classList.add('slideOut');
-    cards[oldCard].parentElement.style.display = 'none';
+    cards[oldCard].parentElement.classList.remove('active');
+    cards[activeCard].parentElement.classList.add('active');
 
     cards[activeCard].classList.remove('slideIn');
-    void cards[activeCard];
+    void cards[activeCard].offsetWidth;
     cards[activeCard].classList.add('slideIn');
-    cards[activeCard].parentElement.style.display = 'flex';
 
     indicators[oldCard].style.backgroundColor = '#000000';
     indicators[activeCard].style.backgroundColor = '#f8c423';
 }
 
 function cardSlider() {
-    for (let i = 0; i < cards.length; i++) {
-        cards[i].parentElement.style.display = 'none';
-    }
-    cards[activeCard].parentElement.style.display = 'flex';
-    indicators[oldCard].style.backgroundColor = '#000000';
+    cards[activeCard].parentElement.classList.add('active');
     indicators[activeCard].style.backgroundColor = '#f8c423';
 }
 
 function resetCards() {
-    const cards = document.querySelectorAll('.card');
-    const indicators = document.querySelectorAll('#indicator div');
-
-    for (let i = 0; i < cards.length; i++) {
-        cards[i].classList.remove('slideIn', 'slideOut');
-        cards[i].parentElement.style.display = 'flex';
-    }
+    cards.forEach(card => card.classList.remove('slideIn'));
 }
 
 prevButton.addEventListener('click', () => {

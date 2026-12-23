@@ -315,16 +315,6 @@ a {
     font-size: 95%;
 }
 
-#below > div > div > ul {
-    display: flex;
-    flex-direction: column;
-    gap: 1vh;
-    padding: max(2vh, 20px) max(2vw, 20px);
-    padding-left: min(4vh, 40px);
-    background-color: #faeca0;
-    border-radius: 10px;
-}
-
 #below li {
     font-size: calc(0.1vw + 15px);
 }
