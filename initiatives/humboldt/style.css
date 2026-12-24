@@ -258,7 +258,7 @@ a {
     }
 
     #map, #map img {
-        width: 25   vw;
+        width: 25vw;
     }
 }
 
@@ -310,12 +310,6 @@ a {
 
     #textual h3 {
         margin: 0;
-    }
-
-    #open img {
-        width: 100%;
-        object-fit: cover;
-        object-position: right bottom;
     }
 
     #map {
