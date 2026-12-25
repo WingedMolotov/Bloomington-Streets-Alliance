@@ -219,6 +219,19 @@ a:has(.card) {
     text-decoration: underline;
 }
 
+.card-text {
+    position: relative;
+}
+
+.card-text i {
+    z-index: 100;
+    font-size: calc(0.5vw + 20px);
+    transform: rotate(45deg);
+    position: absolute;
+    right: max(1.25vw, 15px);
+    color: black;
+}
+
 @media only screen and (min-width: 760px) {
     #cardholder > div {
         display: grid;  

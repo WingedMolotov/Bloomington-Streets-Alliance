@@ -354,8 +354,8 @@ button {
 
 #joincta {
     background-color: #f8c423;
-    margin-right: min(1vw, 10px);
-    margin-bottom: min(1vw, 10px);
+    margin-right: min(2vw, 10px);
+    margin-bottom: min(2vw, 10px);
 }
 
 #joincta:hover {

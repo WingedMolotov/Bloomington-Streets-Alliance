@@ -199,6 +199,12 @@ a {
     text-decoration: underline;
 }
 
+.special {
+    color: black;
+    text-decoration-color: #f8c423 !important;
+    text-decoration-thickness: 1.5px !important;
+}
+
 @media only screen and (min-width: 760px) {
     #listholder {
         display: flex;
